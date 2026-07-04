@@ -1,0 +1,260 @@
+======================================
+Mon 06/15/2026 21:35:24.63 START BACKUP
+Backup data tanggal: 2026-06-14
+Tidak ada data untuk tanggal ini
+Backup tanggal: 2026-06-14
+Tidak ada data
+Mon 06/15/2026 21:35:24.63 FINISH BACKUP
+======================================
+======================================
+Tue 06/16/2026  0:05:00.08 START BACKUP
+Backup data tanggal: 2026-06-15
+Data berhasil disimpan ke: log_sensor/backup_2026-06-15_000503.csv
+Deleted 0 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-15
+Saved: log_aktuator/backup_2026-06-15_000508.csv
+Deleted 0 rows older than 3 days
+SELESAI
+Tue 06/16/2026  0:05:00.08 FINISH BACKUP
+======================================
+======================================
+Tue 06/16/2026 17:20:12.40 START BACKUP
+Backup data tanggal: 2026-06-15
+Data berhasil disimpan ke: log_sensor/backup_2026-06-15_172021.csv
+Deleted 0 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-15
+Saved: log_aktuator/backup_2026-06-15_172027.csv
+Deleted 0 rows older than 3 days
+SELESAI
+Tue 06/16/2026 17:20:12.40 FINISH BACKUP
+======================================
+======================================
+Tue 06/16/2026 17:20:52.06 START BACKUP
+Backup data tanggal: 2026-06-15
+Data berhasil disimpan ke: log_sensor/backup_2026-06-15_172055.csv
+Deleted 0 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-15
+Saved: log_aktuator/backup_2026-06-15_172100.csv
+Deleted 0 rows older than 3 days
+SELESAI
+Tue 06/16/2026 17:20:52.06 FINISH BACKUP
+======================================
+======================================
+Wed 06/17/2026  0:05:01.68 START BACKUP
+Backup data tanggal: 2026-06-16
+Data berhasil disimpan ke: log_sensor/backup_2026-06-16_000512.csv
+Deleted 0 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-16
+Saved: log_aktuator/backup_2026-06-16_000515.csv
+Deleted 0 rows older than 3 days
+SELESAI
+Wed 06/17/2026  0:05:01.68 FINISH BACKUP
+======================================
+======================================
+Thu 06/18/2026  0:05:02.06 START BACKUP
+Backup data tanggal: 2026-06-17
+Data berhasil disimpan ke: log_sensor/backup_2026-06-17_000510.csv
+Deleted 311 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-17
+Saved: log_aktuator/backup_2026-06-17_000513.csv
+Deleted 2 rows older than 3 days
+SELESAI
+Thu 06/18/2026  0:05:02.06 FINISH BACKUP
+======================================
+======================================
+Fri 06/19/2026  0:05:02.05 START BACKUP
+Backup data tanggal: 2026-06-18
+Data berhasil disimpan ke: log_sensor/backup_2026-06-18_000510.csv
+Deleted 36474 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-18
+Saved: log_aktuator/backup_2026-06-18_000515.csv
+Deleted 573 rows older than 3 days
+SELESAI
+Fri 06/19/2026  0:05:02.05 FINISH BACKUP
+======================================
+======================================
+Sat 06/20/2026  0:05:01.81 START BACKUP
+Backup data tanggal: 2026-06-19
+Data berhasil disimpan ke: log_sensor/backup_2026-06-19_000512.csv
+Deleted 24261 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-19
+Saved: log_aktuator/backup_2026-06-19_000516.csv
+Deleted 273 rows older than 3 days
+SELESAI
+Sat 06/20/2026  0:05:01.81 FINISH BACKUP
+======================================
+======================================
+Sun 06/21/2026  0:05:01.38 START BACKUP
+Backup data tanggal: 2026-06-20
+Data berhasil disimpan ke: log_sensor/backup_2026-06-20_000505.csv
+Deleted 32104 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-20
+Saved: log_aktuator/backup_2026-06-20_000508.csv
+Deleted 344 rows older than 3 days
+SELESAI
+Sun 06/21/2026  0:05:01.38 FINISH BACKUP
+======================================
+======================================
+Mon 06/22/2026  0:05:01.41 START BACKUP
+Backup data tanggal: 2026-06-21
+Data berhasil disimpan ke: log_sensor/backup_2026-06-21_000506.csv
+Deleted 43080 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-21
+Saved: log_aktuator/backup_2026-06-21_000511.csv
+Deleted 237 rows older than 3 days
+SELESAI
+Mon 06/22/2026  0:05:01.41 FINISH BACKUP
+======================================
+======================================
+Tue 06/23/2026  0:05:01.44 START BACKUP
+Backup data tanggal: 2026-06-22
+Data berhasil disimpan ke: log_sensor/backup_2026-06-22_000509.csv
+Deleted 31207 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-22
+Saved: log_aktuator/backup_2026-06-22_000513.csv
+Deleted 126 rows older than 3 days
+SELESAI
+Tue 06/23/2026  0:05:01.44 FINISH BACKUP
+======================================
+======================================
+Wed 06/24/2026  0:05:01.46 START BACKUP
+Backup data tanggal: 2026-06-23
+Data berhasil disimpan ke: log_sensor/backup_2026-06-23_000509.csv
+Deleted 14636 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-23
+Saved: log_aktuator/backup_2026-06-23_000512.csv
+Deleted 220 rows older than 3 days
+SELESAI
+Wed 06/24/2026  0:05:01.46 FINISH BACKUP
+======================================
+======================================
+Thu 06/25/2026  0:05:01.76 START BACKUP
+Backup data tanggal: 2026-06-24
+Data berhasil disimpan ke: log_sensor/backup_2026-06-24_000507.csv
+Deleted 37138 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-24
+Saved: log_aktuator/backup_2026-06-24_000512.csv
+Deleted 133 rows older than 3 days
+SELESAI
+Thu 06/25/2026  0:05:01.76 FINISH BACKUP
+======================================
+======================================
+Fri 06/26/2026  0:05:01.78 START BACKUP
+Backup data tanggal: 2026-06-25
+Data berhasil disimpan ke: log_sensor/backup_2026-06-25_000511.csv
+Deleted 43170 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-25
+Saved: log_aktuator/backup_2026-06-25_000516.csv
+Deleted 131 rows older than 3 days
+SELESAI
+Fri 06/26/2026  0:05:01.78 FINISH BACKUP
+======================================
+======================================
+Sat 06/27/2026  0:05:01.79 START BACKUP
+Backup data tanggal: 2026-06-26
+Data berhasil disimpan ke: log_sensor/backup_2026-06-26_000511.csv
+Deleted 42714 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-26
+Saved: log_aktuator/backup_2026-06-26_000514.csv
+Deleted 102 rows older than 3 days
+SELESAI
+Sat 06/27/2026  0:05:01.79 FINISH BACKUP
+======================================
+======================================
+Sun 06/28/2026  0:05:01.82 START BACKUP
+Backup data tanggal: 2026-06-27
+Data berhasil disimpan ke: log_sensor/backup_2026-06-27_000511.csv
+Deleted 29739 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-27
+Saved: log_aktuator/backup_2026-06-27_000516.csv
+Deleted 104 rows older than 3 days
+SELESAI
+Sun 06/28/2026  0:05:01.82 FINISH BACKUP
+======================================
+======================================
+Mon 06/29/2026  0:05:01.80 START BACKUP
+Backup data tanggal: 2026-06-28
+Data berhasil disimpan ke: log_sensor/backup_2026-06-28_000510.csv
+Deleted 43173 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-28
+Saved: log_aktuator/backup_2026-06-28_000516.csv
+Deleted 149 rows older than 3 days
+SELESAI
+Mon 06/29/2026  0:05:01.80 FINISH BACKUP
+======================================
+======================================
+Tue 06/30/2026  0:05:01.84 START BACKUP
+Backup data tanggal: 2026-06-29
+Data berhasil disimpan ke: log_sensor/backup_2026-06-29_000511.csv
+Deleted 43172 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-29
+Saved: log_aktuator/backup_2026-06-29_000517.csv
+Deleted 49 rows older than 3 days
+SELESAI
+Tue 06/30/2026  0:05:01.84 FINISH BACKUP
+======================================
+======================================
+Wed 07/01/2026  0:05:01.89 START BACKUP
+Backup data tanggal: 2026-06-30
+Data berhasil disimpan ke: log_sensor/backup_2026-06-30_000512.csv
+Deleted 43168 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-06-30
+Saved: log_aktuator/backup_2026-06-30_000516.csv
+Deleted 40 rows older than 3 days
+SELESAI
+Wed 07/01/2026  0:05:01.89 FINISH BACKUP
+======================================
+======================================
+Thu 07/02/2026  0:05:01.92 START BACKUP
+Backup data tanggal: 2026-07-01
+Data berhasil disimpan ke: log_sensor/backup_2026-07-01_000510.csv
+Deleted 43093 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-07-01
+Saved: log_aktuator/backup_2026-07-01_000515.csv
+Deleted 104 rows older than 3 days
+SELESAI
+Thu 07/02/2026  0:05:01.92 FINISH BACKUP
+======================================
+======================================
+Fri 07/03/2026  0:05:01.80 START BACKUP
+Backup data tanggal: 2026-07-02
+Data berhasil disimpan ke: log_sensor/backup_2026-07-02_000505.csv
+Deleted 43028 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-07-02
+Saved: log_aktuator/backup_2026-07-02_000510.csv
+Deleted 654 rows older than 3 days
+SELESAI
+Fri 07/03/2026  0:05:01.80 FINISH BACKUP
+======================================
+======================================
+Sat 07/04/2026  0:05:01.39 START BACKUP
+Backup data tanggal: 2026-07-03
+Data berhasil disimpan ke: log_sensor/backup_2026-07-03_000509.csv
+Deleted 43147 rows older than 3 days
+SELESAI
+Backup tanggal: 2026-07-03
+Saved: log_aktuator/backup_2026-07-03_000515.csv
+Deleted 136 rows older than 3 days
+SELESAI
+Sat 07/04/2026  0:05:01.39 FINISH BACKUP
+======================================

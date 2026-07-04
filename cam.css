@@ -1,0 +1,257 @@
+.cam-page {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  padding: 24px;
+
+  box-sizing: border-box;
+}
+
+
+/* STREAM BOX */
+.stream-box {
+
+  width: 100%;
+
+  max-width: 1000px;
+
+  padding: 12px;
+
+  border-radius: 24px;
+
+  background: rgba(255,255,255,0.04);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.35);
+}
+
+
+/* VIDEO */
+.camera-stream {
+
+  width: 100%;
+
+  border-radius: 18px;
+
+  aspect-ratio: 16 / 9;
+
+  object-fit: cover;
+
+  background: #020617;
+}
+
+
+/* BUTTON BASE */
+.cam-btn,
+.yolo-btn {
+
+  min-width: 220px;
+
+  padding: 14px 24px;
+
+  border: none;
+
+  border-radius: 16px;
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.3s ease;
+
+  box-shadow:
+    0 5px 15px rgba(0,0,0,0.25);
+}
+
+
+/* =========================
+   CAMERA BUTTON
+========================= */
+
+/* OFF */
+.cam-btn.active {
+
+  background:
+    linear-gradient(
+      135deg,
+      #ef4444,
+      #dc2626
+    );
+}
+
+
+/* ON */
+.cam-btn {
+
+  background:
+    linear-gradient(
+      135deg,
+      #22c55e,
+      #16a34a
+    );
+}
+
+
+/* =========================
+   YOLO BUTTON
+========================= */
+
+/* OFF */
+.yolo-btn {
+
+  background:
+    linear-gradient(
+      135deg,
+      #64748b,
+      #475569
+    );
+}
+
+
+/* ON */
+.yolo-btn.active {
+
+  background:
+    linear-gradient(
+      135deg,
+      #a855f7,
+      #7e22ce
+    );
+}
+
+
+/* =========================
+   HOVER EFFECT
+========================= */
+
+.cam-btn:hover,
+.yolo-btn:hover {
+
+  transform: translateY(-3px);
+
+  background:
+    linear-gradient(
+      135deg,
+      #38bdf8,
+      #a78bfa
+    );
+
+  box-shadow:
+    0 10px 25px rgba(56,189,248,0.35),
+    0 0 20px rgba(167,139,250,0.25);
+}
+
+
+/* CLICK */
+.cam-btn:active,
+.yolo-btn:active {
+
+  transform: scale(0.96);
+}
+
+
+/* LIGHT MODE */
+body.light-mode .stream-box {
+
+  background: rgba(255,255,255,0.85);
+
+  border: 1px solid rgba(0,0,0,0.08);
+
+  box-shadow:
+    0 8px 24px rgba(0,0,0,0.08);
+}
+
+body.light-mode .camera-stream {
+
+  background: #e2e8f0;
+}
+
+
+.status-normal {
+
+  background: #16a34a;
+
+  color: white;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  font-weight: bold;
+
+  text-align: center;
+
+  margin-bottom: 10px;
+}
+
+.status-abnormal {
+
+  background: #dc2626;
+
+  color: white;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  font-weight: bold;
+
+  text-align: center;
+
+  margin-bottom: 10px;
+
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+
+  50% {
+    opacity: 0.6;
+  }
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .cam-page {
+
+    padding: 16px;
+  }
+
+  .cam-btn,
+  .yolo-btn {
+
+    width: 100%;
+  }
+
+  .stream-box {
+
+    padding: 8px;
+
+    border-radius: 18px;
+  }
+}
